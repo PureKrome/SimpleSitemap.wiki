@@ -8,9 +8,7 @@ When you have a small data set/collection (lets say, a few hundred or so results
         const int pageSize = 25000;
 
         // 1. Grab our data - all the data or just a a page of it.
-        var products = page.HasValue
-            ? GetProductsByPage(page.Value, pageSize)
-            : GetProductsFromSomeMagicPlace();
+        var products = GetProducts(page.Value, pageSize);
 
         // 2. Convert it to a sitemap collection.
         var sitemapNodes = (from p in products
