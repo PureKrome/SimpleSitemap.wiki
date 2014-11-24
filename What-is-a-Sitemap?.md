@@ -1,5 +1,3 @@
-#What is a Sitemap?
-
 It's a standard/protocol to list url's for a search engine (crawler/bot) to index.
 
 Example:
