@@ -11,8 +11,8 @@ When you have a collection of data that needs to be indexed by a search engine (
 **Sitemaps** are the standard to this.
 
 ### How to use this library
-1. [Creating a sitemap for a small collection of data](https://github.com/PureKrome/SimpleSitemap/wiki/Small-data-collection-example).
-2. [Create a sitemap for a huge collection of data](https://github.com/PureKrome/SimpleSitemap/wiki/Huge-data-collection-example) (note: is slightly harder, but worth it).
+1. [Creating a sitemap for a small collection of data](https://github.com/PureKrome/SimpleSitemap/wiki/sitemap-index-example).
+2. [Create a sitemap for a huge collection of data](https://github.com/PureKrome/SimpleSitemap/wiki/urlset-example) (note: is slightly harder, but worth it).
 
 ### Hat Tip
 I would like to tip my virtual hat to Daniel Crenna and his [Sitemap GH repository](https://github.com/danielcrenna/sitemaps). His code was the inspiration until I found some limitations using it with huge datasets. I thought of forking/PR'ing but my changes would have been a nearly new direction. 
