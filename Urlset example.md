@@ -8,7 +8,7 @@ So lets get smart with getting our partioned data..
 ```sql
 CREATE PROCEDURE [dbo].[Products_SitemapPartitioned]
 (
-    @pageSize INTEGER
+    @pageSize INTEGER - Eg. 25,0000 records per 'page'.
 )
 AS
 BEGIN
@@ -23,8 +23,9 @@ BEGIN
         WHERE StatusType = 1 -- Is for sale
         AND a.IsVisible = 1
     ) x
-    WHERE x.RowNumber % @pageSize = 1  -- NOTE: yes, that's modula 1, not a zero.
-                                       --       First row is row #1, not row #0. 
+    WHERE x.RowNumber % @pageSize = 1  -- NOTE: yes, that's MOD 1, not MOD zero.
+                                       --       We're after all rows that have 
+                                       --       the remainder 1, by our page size. 
 END
 ```
 
