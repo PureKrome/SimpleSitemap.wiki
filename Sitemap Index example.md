@@ -2,7 +2,7 @@ Unless you have a small data set, you generally would want to create a `<sitemap
 
 To do that, we need to grab our data in a _partitioned_ result, then render that result as a sitemap.
 
-To retrieve your results as a paritioned result, I have created a sample SQL script to help you create your own one.
+To retrieve your results as a paritioned result, I have [created a sample SQL script](https://github.com/PureKrome/SimpleSitemap/wiki/How-to-partition-your-data-set-in-MS-SQL-Server) to help you create your own one.
 
 ### Setup
 
