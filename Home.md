@@ -15,4 +15,4 @@ When you have a collection of data that needs to be indexed by a search engine (
 2. [Next, create the Urlset list.](https://github.com/PureKrome/SimpleSitemap/wiki/urlset-example) (note: is slightly harder, but worth it).
 
 ### Hat Tip
-I would like to tip my virtual hat to Daniel Crenna and his [Sitemap GitHub repository](https://github.com/danielcrenna/sitemaps). His code was the inspiration until I found some limitations using it with huge datasets. I thought of forking/PR'ing but my changes would have been a nearly new direction. 
+I would like to tip my virtual hat to [Daniel Crenna](https://github.com/danielcrenna) and his Sitemap GitHub repository (which doesn't seem to be available anymore). His code was the inspiration until I found some limitations using it with huge datasets. I thought of forking/PR'ing but my changes would have been a nearly new direction. 
